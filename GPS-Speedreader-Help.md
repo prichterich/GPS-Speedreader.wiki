@@ -1,5 +1,3 @@
-Welcome to the GPS-Speedreader wiki!
-
 -   [Introduction](#introduction)
 -   [Supported file types and devices](#supported-file-types-and-devices)
 -   [Quick start](#quick-start)
