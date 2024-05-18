@@ -46,13 +46,13 @@ estimates), and cannot be used for submission to the GPS Team Challenge.
 
 ## Quick start
 
-Download GPS Speedreader from
-<https://ecwindfest.org/GPS/GPSSpeedreader.html>. The download is a ZIP
+Download GPS Speedreader from the code section. The download is a ZIP
 archive with the program (for MacOS and Windows) or an executable jar
 file (for Linux). Unpack the ZIP archive and move the program to a
-location of your choice. \>*The program requires Java. If Java is not
+location of your choice. _The program requires Java. If Java is not
 installed on your computer, you can download it for free at
-<https://www.java.com/en/download/>*.
+<https://www.java.com/en/download> or
+<https://adoptium.net/temurin/releases/>_.
 
 Start GPS Speedreader by double-clicking on the "GPS Speedreader"
 application (or jar file). Depending on your system, you may see
