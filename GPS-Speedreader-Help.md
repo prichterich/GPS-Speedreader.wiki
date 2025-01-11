@@ -23,9 +23,7 @@ Challenge, and runs on MacOS, Windows, and Linux. The primary goals were
 fast analysis, especially of large GPS files; high accuracy; and easy
 submission to the GPSTC web site.
 
-GPS Speedreader is free to use, and supplied without any warranties. If
-you find GPS Speedreader useful, and/or would like to support future
-development, "beer money" donations are welcome! 
+GPS Speedreader is free to use, and supplied without any warranties. 
 
 ## Supported file types and devices
 
@@ -40,9 +38,7 @@ GPS Speedreader can read the following file types:
 -   .gpx files.
 
 Speedreader does *not* support other file formats not listed above.
-Please note that files in .fit and .gpx format typically do not contain
-all the information required for accurate analysis (for example error
-estimates), and cannot be used for submission to the GPS Team Challenge.
+Please note that files in .gpx format cannot be used for submission to the GPS Team Challenge.
 
 ## Quick start
 
@@ -67,6 +63,7 @@ category), and show the data and results in a single window.
 
 ## Submitting speed results to GPSTC
 
+
 To submit your session results to the GPS Team Challenge web site, go to
 the "File" menu, and select "View results in browser". Speedreader will
 write the result to a temporary HTML file, and open a web browser to
@@ -75,13 +72,13 @@ show the results. Below the results, you should see a blue button
 on it, a new window should open where the results are filled into the
 "Post session" form. *If you are not logged in, you'll be prompted to
 log in first.* To complete the posting, enter any comment you may want
-to add, and press the "Post" button. For files that do not contain error
-estimates or the number of satellites used, the "Submit" button will be
-disabled, since GPSTC postings require that posted tracks contain these
-data. Similarly, the "Submit" button will be disabled if the filter
-settings were changed to less stringent values than the default
-settings; when the original data did not contain "doppler" speed; and
-when the original file was in .gpx format.
+to add, and press the "Post" button. 
+
+**The "Submit this session" button 	is disabled if the data do not meet the requirements for GPSTC postings.** To allow posting, the following criteria must be met:
+
+* Data must be from binary files in .sbp, .sbn, .ubx, .oao, .gpy, or .fit files
+* .fit files must be from approved Garmin watches (currently, only 255 or 255 Music), and must be recorded with "All GNSS systems + multiband" settings, and an activity that does not cause heavy filtering
+* Files in other formats must contain both satellite data and accuract estimates (SDoP for Locosys units, or sAcc for u-blox based units like the Motion and ESP DIY loggers); and filters must be used that are at least as stringent as the default filters (except for minimum speed)
 
 ## View options
 
@@ -311,9 +308,9 @@ through (i.e. had a minimum speed of at least 9 knots), how many turns
 were decent (minimum speed of 5 knots), and how many turns were dry
 (minimum speed above 1 knot).
 
-The turn analysis table can be sorted by clicking on the column headers.
+The turn analysis table **can be sorted** by clicking on the column headers.
 At the bottom, you can select to see only jibes, only tacks, or both
-jibes and tacks.
+jibes and tacks. You can also **set the length of the "exit" leg** after the turn; this can be useful when working on foil jibes and foot switches, where crashed sometime occur more than 50 meters after the center of the turn. 
 
 #### Show full tracks
 
@@ -413,11 +410,16 @@ top-left side of the main window.
 Lets you choose which graph panels to show; set the time zone; and a few
 other more or less useful things.
 
-Selecting the "Show expert menu items" check box will add a few menu
+Selecting the "**Show expert menu items**" check box will add a few menu
 items that are intended for experts only. One of these options lets you
 change thresholds for filters used to identify invalid data points.
 *Note that setting filter options to less stringent settings than
 default will disable the "Post session to the GPSTC web site" button!*
+
+Selecting the "Show expert menu items" check box will also add additional options to the Preferences dialog (when you open it the next time):
+
+* The "FIT time adjustment" is intended for comparing data from Garmin watches to data from other GPS files. The doppler speeds in the Garmin FIT files often show a delay relative to data from other units, which is most likely caused by filtering in the Garmin firmware. If a non-zero number is entered here, the time stamps of the data in the FIT file will be adjusted by this number of milliseconds (1400 is often a good adjustment).
+* When the "Draw positional speeds" checkbox is checked, Speedreader will also draw speeds calculated from the position data. This can be useful to analyze artifacts, and to estimate the filtering delay discussed above, since position data typically do not show the filtering delay often seen in doppler speeds.
 
 #### KML Export Settings
 
