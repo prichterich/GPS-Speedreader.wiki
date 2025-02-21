@@ -77,7 +77,7 @@ to add, and press the "Post" button.
 **The "Submit this session" button 	is disabled if the data do not meet the requirements for GPSTC postings.** To allow posting, the following criteria must be met:
 
 * Data must be from binary files in .sbp, .sbn, .ubx, .oao, .gpy, or .fit files
-* .fit files must be from approved Garmin watches (currently, only 255 or 255 Music), and must be recorded with "All GNSS systems + multiband" settings, and an activity that does not cause heavy filtering
+* .fit files must be from Garmin watches, and must be recorded with "All GNSS systems + multiband" settings, and an activity that does not cause heavy filtering; please check the current GPSTC guidelines which Garmin watches are approved
 * Files in other formats must contain both satellite data and accuract estimates (SDoP for Locosys units, or sAcc for u-blox based units like the Motion and ESP DIY loggers); and filters must be used that are at least as stringent as the default filters (except for minimum speed)
 
 ## View options
